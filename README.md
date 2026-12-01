@@ -1,17 +1,12 @@
 <div align="center">
 
-<a href="https://rimevessel.com">
-  <img src="./assets/banner.png" alt="VESSEL — Engineered in code. Driven by intelligence." width="100%" />
-</a>
-
-<br />
 <br />
 
 <a href="https://rimevessel.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/logo-light.svg" />
-    <img src="./assets/logo-light.svg" alt="VESSEL Mark" height="32" />
+    <img src="./assets/logo-light.svg" alt="VESSEL Mark" height="48" />
   </picture>
 </a>
 
