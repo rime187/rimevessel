@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 16" fill="none" role="presentation">
+  <defs>
+    <linearGradient id="hairline-light" x1="0" y1="8" x2="1200" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D4D4D8" stop-opacity="0" />
+      <stop offset="18%" stop-color="#D4D4D8" stop-opacity="0.85" />
+      <stop offset="47%" stop-color="#A1A1AA" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#A1A1AA" stop-opacity="0" />
+      <stop offset="53%" stop-color="#A1A1AA" stop-opacity="0.95" />
+      <stop offset="82%" stop-color="#D4D4D8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#D4D4D8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <line x1="0" y1="8" x2="584" y2="8" stroke="url(#hairline-light)" stroke-width="1" />
+  <line x1="616" y1="8" x2="1200" y2="8" stroke="url(#hairline-light)" stroke-width="1" />
+  <polygon points="600,4 604,8 600,12 596,8" fill="#52525B" opacity="0.85" />
+</svg>
